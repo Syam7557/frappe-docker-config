@@ -2,5 +2,13 @@
   {
     "url": "https://github.com/Syam7557/library_management.git",
     "branch": "develop"
+  },
+  {
+    "url": "https://github.com/frappe/erpnext.git",
+    "branch": "version-15"
+  },
+  {
+    "url": "https://github.com/frappe/hrms.git",
+    "branch": "version-15"
   }
 ]
